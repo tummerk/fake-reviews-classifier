@@ -1,0 +1,32 @@
+# Data and models (large binaries, not versioned)
+data/
+models/
+reports/figures/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/private (practice report builder contains personal data)
+_build_report.py
+.claude/
